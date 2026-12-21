@@ -4,6 +4,9 @@ name: live-stack
 # two to start) and dependent on Metabase's API staying the shape it is today,
 # so it is not part of the gate that runs on every push.
 on: [workflow_dispatch]
+permissions:
+  contents: read
+
 jobs:
   live:
     runs-on: ubuntu-latest
